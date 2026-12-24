@@ -34,16 +34,7 @@ MGAide、毛怪助手（原 毛怪的宝库）是面向 Hanser 粉丝（毛怪�
 
 ### 特色界面
 
-<table>
-  <tr>
-    <td><img src="screenshot/feature-rearcard-player.png" width="240"></td>
-    <td><img src="screenshot/feature-rearcard-lyrics.png" width="240"></td>
-    <td>
-      <img src="screenshot/feature-combo-1.png" width="230">
-      <img src="screenshot/feature-combo-2.png" width="230">
-    </td>
-  </tr>
-</table>
+<img src="screenshot/feature.png" width="100%">
 
 ## 运行要求
 
