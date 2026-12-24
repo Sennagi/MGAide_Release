@@ -27,7 +27,7 @@ MGAide、毛怪助手（原 毛怪的宝库）是面向 Hanser 粉丝（毛怪�
 
 ### 小镇合作板块界面
 
-<img src="screenshot/town-home.png" width="24%"> <img src="screenshot/town-wide.png" width="24%">
+<img src="screenshot/town-wide.png" width="24%"> <img src="screenshot/town-trade.png" width="24%"> <img src="screenshot/town-manual.png" width="24%"> <img src="screenshot/town-more.png" width="24%">
 
 ### 特色界面
 
