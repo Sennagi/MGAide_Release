@@ -19,12 +19,14 @@ MGAide、毛怪助手（原 毛怪的宝库）是面向 Hanser 粉丝（毛怪�
 ### 主要界面
 
 <img src="screenshot/main-audio.png" width="24%"> <img src="screenshot/main-tools.png" width="24%"> <img src="screenshot/main-dynamic.png" width="24%"> <img src="screenshot/main-mine.png" width="24%">
-<img src="screenshot/mine-widgets.png" width="24%"> <img src="screenshot/mine-cards.png" width="24%">
+
+<img src="screenshot/mine-widgets.png" width="49%"> <img src="screenshot/mine-cards.png" width="49%">
 
 ### 播放界面
 
 <img src="screenshot/player-cover.png" width="24%"> <img src="screenshot/player-lyrics.png" width="24%"> <img src="screenshot/player-comment.png" width="24%"> <img src="screenshot/player-card.png" width="24%">
-<img src="screenshot/player-landscape.png" width="49%">
+
+<img src="screenshot/player-landscape-controls.png" width="49%"> <img src="screenshot/player-landscape.png" width="49%">
 
 ### 小镇合作板块界面
 
