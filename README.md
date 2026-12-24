@@ -43,10 +43,6 @@ MGAide、毛怪助手（原 毛怪的宝库）是面向 Hanser 粉丝（毛怪�
 - 从源码构建：`./gradlew :app:assembleDebug`，产物位于 `app/build/outputs/apk/debug/app-debug.apk`
 - 应用内提供自更新，可在设置中检查并安装新版本
 
-## 参与开发
-
-开发前请阅读[工作区约定](AGENTS.md)和[源码地图](docs/architecture.md)。
-
 ## 致谢
 
 - [Miuix](https://github.com/compose-miuix-ui/miuix) - UI 组件与设计体系
