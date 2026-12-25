@@ -8,7 +8,7 @@
 
 ## 项目简介
 
-MGAide、毛怪助手（原 毛怪的宝库）是面向 Hanser 粉丝（毛怪）的非官方综合工具箱，整合听歌、找图、资讯与同好交流于一体，基于 Jetpack Compose、Miuix 和 AndroidX Media3 构建。
+MG Aide、毛怪助手(原 毛怪的宝库)是面向 Hanser 粉丝(毛怪)的非官方综合工具箱，整合听歌、找图、资讯与同好交流于一体，基于 Jetpack Compose、Miuix 和 AndroidX Media3 构建。
 
 - 音乐：常规曲库 / 线下 Live / 直播切片 / 素材在线收听，收录 Hanser 翻唱与原创曲目，支持歌词显示、下载
 - 作品：设有图库、资源市场等功能板块汇集壁纸、表情包、粉丝二创作品
@@ -44,8 +44,6 @@ MGAide、毛怪助手（原 毛怪的宝库）是面向 Hanser 粉丝（毛怪�
 - 背景模糊、液态玻璃等运行时视觉效果需要 Android 13+
 
 ## 下载与安装
-
-- 从源码构建：`./gradlew :app:assembleDebug`，产物位于 `app/build/outputs/apk/debug/app-debug.apk`
 - 应用内提供自更新，可在设置中检查并安装新版本
 
 ## 致谢
